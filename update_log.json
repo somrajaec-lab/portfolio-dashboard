@@ -1,5 +1,5 @@
 {
-  "run_time": "2026-12-12T11:53:45.528921+05:30",
+  "run_time": "2026-12-15T16:07:34.014650+05:30",
   "total": 28,
   "success": 28,
   "failed": 0,
@@ -8,7 +8,7 @@
       "ticker": "ANTELOPUS",
       "status": "ok",
       "ltp": null,
-      "pe": 6.0,
+      "pe": null,
       "down_52w": null
     },
     {
@@ -29,7 +29,7 @@
       "ticker": "BANKINDIA",
       "status": "ok",
       "ltp": null,
-      "pe": 6.0,
+      "pe": null,
       "down_52w": null
     },
     {
@@ -64,14 +64,14 @@
       "ticker": "GKENERGY",
       "status": "ok",
       "ltp": null,
-      "pe": 6.0,
+      "pe": null,
       "down_52w": null
     },
     {
       "ticker": "ICICIBANK",
       "status": "ok",
       "ltp": null,
-      "pe": 6.0,
+      "pe": null,
       "down_52w": null
     },
     {
@@ -92,7 +92,7 @@
       "ticker": "KPEL",
       "status": "ok",
       "ltp": null,
-      "pe": 6.0,
+      "pe": null,
       "down_52w": null
     },
     {
@@ -148,14 +148,14 @@
       "ticker": "OBEROIRLTY",
       "status": "ok",
       "ltp": null,
-      "pe": 6.0,
+      "pe": null,
       "down_52w": null
     },
     {
       "ticker": "SENCO",
       "status": "ok",
       "ltp": null,
-      "pe": null,
+      "pe": 6.0,
       "down_52w": null
     },
     {
@@ -169,14 +169,14 @@
       "ticker": "SPORTKING",
       "status": "ok",
       "ltp": null,
-      "pe": 6.0,
+      "pe": null,
       "down_52w": null
     },
     {
       "ticker": "SYRMA",
       "status": "ok",
       "ltp": null,
-      "pe": 6.0,
+      "pe": null,
       "down_52w": null
     },
     {
@@ -197,7 +197,7 @@
       "ticker": "ZAGGLE",
       "status": "ok",
       "ltp": null,
-      "pe": 6.0,
+      "pe": null,
       "down_52w": null
     }
   ]
