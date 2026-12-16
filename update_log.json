@@ -1,5 +1,5 @@
 {
-  "run_time": "2026-12-16T11:52:13.920864+05:30",
+  "run_time": "2026-12-17T03:03:14.330148+05:30",
   "total": 28,
   "success": 28,
   "failed": 0,
@@ -8,14 +8,14 @@
       "ticker": "ANTELOPUS",
       "status": "ok",
       "ltp": null,
-      "pe": 6.0,
+      "pe": null,
       "down_52w": null
     },
     {
       "ticker": "AUBANK",
       "status": "ok",
       "ltp": null,
-      "pe": 6.0,
+      "pe": null,
       "down_52w": null
     },
     {
@@ -78,7 +78,7 @@
       "ticker": "ICIL",
       "status": "ok",
       "ltp": null,
-      "pe": 6.0,
+      "pe": null,
       "down_52w": null
     },
     {
@@ -134,7 +134,7 @@
       "ticker": "NETWEB",
       "status": "ok",
       "ltp": null,
-      "pe": 6.0,
+      "pe": null,
       "down_52w": null
     },
     {
@@ -155,14 +155,14 @@
       "ticker": "SENCO",
       "status": "ok",
       "ltp": null,
-      "pe": 6.0,
+      "pe": null,
       "down_52w": null
     },
     {
       "ticker": "SENORES",
       "status": "ok",
       "ltp": null,
-      "pe": 6.0,
+      "pe": null,
       "down_52w": null
     },
     {
@@ -190,7 +190,7 @@
       "ticker": "WAAREERTL",
       "status": "ok",
       "ltp": null,
-      "pe": 6.0,
+      "pe": null,
       "down_52w": null
     },
     {
