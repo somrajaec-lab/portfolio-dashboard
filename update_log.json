@@ -1,5 +1,5 @@
 {
-  "run_time": "2026-12-15T16:07:34.014650+05:30",
+  "run_time": "2026-12-16T11:52:13.920864+05:30",
   "total": 28,
   "success": 28,
   "failed": 0,
@@ -8,7 +8,7 @@
       "ticker": "ANTELOPUS",
       "status": "ok",
       "ltp": null,
-      "pe": null,
+      "pe": 6.0,
       "down_52w": null
     },
     {
@@ -22,7 +22,7 @@
       "ticker": "AVANTIFEED",
       "status": "ok",
       "ltp": null,
-      "pe": 6.0,
+      "pe": null,
       "down_52w": null
     },
     {
@@ -36,28 +36,28 @@
       "ticker": "BONDADA",
       "status": "ok",
       "ltp": null,
-      "pe": 6.0,
+      "pe": null,
       "down_52w": null
     },
     {
       "ticker": "BSE",
       "status": "ok",
       "ltp": null,
-      "pe": 6.0,
+      "pe": null,
       "down_52w": null
     },
     {
       "ticker": "CANBK",
       "status": "ok",
       "ltp": null,
-      "pe": 6.0,
+      "pe": null,
       "down_52w": null
     },
     {
       "ticker": "EIHAHOTELS",
       "status": "ok",
       "ltp": null,
-      "pe": 6.0,
+      "pe": null,
       "down_52w": null
     },
     {
@@ -85,7 +85,7 @@
       "ticker": "KARURVYSYA",
       "status": "ok",
       "ltp": null,
-      "pe": 6.0,
+      "pe": null,
       "down_52w": null
     },
     {
@@ -99,14 +99,14 @@
       "ticker": "KPIGREEN",
       "status": "ok",
       "ltp": null,
-      "pe": 6.0,
+      "pe": null,
       "down_52w": null
     },
     {
       "ticker": "KPITTECH",
       "status": "ok",
       "ltp": null,
-      "pe": 6.0,
+      "pe": null,
       "down_52w": null
     },
     {
@@ -141,7 +141,7 @@
       "ticker": "NH",
       "status": "ok",
       "ltp": null,
-      "pe": 6.0,
+      "pe": null,
       "down_52w": null
     },
     {
@@ -183,7 +183,7 @@
       "ticker": "WAAREEENER",
       "status": "ok",
       "ltp": null,
-      "pe": 6.0,
+      "pe": null,
       "down_52w": null
     },
     {
